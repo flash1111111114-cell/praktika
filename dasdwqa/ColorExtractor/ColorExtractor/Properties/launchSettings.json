@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "ColorExtractor": {
+      "commandName": "Project",
+      "commandLineArgs": "\"C:\\Users\\korad\\Desktop\\dasdwqa\\ylanite_nietjuhart-autumn-8367628_1920.jpg\""
+    }
+  }
+}

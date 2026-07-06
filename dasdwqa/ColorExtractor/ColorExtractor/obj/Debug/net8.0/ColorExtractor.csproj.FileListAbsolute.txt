@@ -1,0 +1,17 @@
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\bin\Debug\net8.0\ColorExtractor.exe
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\bin\Debug\net8.0\ColorExtractor.deps.json
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\bin\Debug\net8.0\ColorExtractor.runtimeconfig.json
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\bin\Debug\net8.0\ColorExtractor.dll
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\bin\Debug\net8.0\ColorExtractor.pdb
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\bin\Debug\net8.0\SixLabors.ImageSharp.dll
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\obj\Debug\net8.0\ColorExtractor.csproj.AssemblyReference.cache
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\obj\Debug\net8.0\ColorExtractor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\obj\Debug\net8.0\ColorExtractor.AssemblyInfoInputs.cache
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\obj\Debug\net8.0\ColorExtractor.AssemblyInfo.cs
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\obj\Debug\net8.0\ColorExtractor.csproj.CoreCompileInputs.cache
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\obj\Debug\net8.0\ColorExt.C3CF0427.Up2Date
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\obj\Debug\net8.0\ColorExtractor.dll
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\obj\Debug\net8.0\refint\ColorExtractor.dll
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\obj\Debug\net8.0\ColorExtractor.pdb
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\obj\Debug\net8.0\ColorExtractor.genruntimeconfig.cache
+C:\Users\korad\Desktop\dasdwqa\ColorExtractor\ColorExtractor\obj\Debug\net8.0\ref\ColorExtractor.dll
